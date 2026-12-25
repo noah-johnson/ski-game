@@ -6,7 +6,7 @@ A 3D skiing game for Windows. Your tracks stay in the snow, so the mountain gets
 
 <p>
   <a href="https://github.com/noah-johnson/ski-game/releases/latest"><img src="images/download-button.png" alt="Download for Windows" width="260"></a><br>
-  <sub>Free, version 1.0, 298 MB</sub>
+  <sub>Free, version 1.1, 302 MB</sub>
 </p>
 
 https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
@@ -22,10 +22,10 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
   </tr>
   <tr>
     <td><img src="images/tree-skiing.jpg" alt="Skiing between the trees"></td>
-    <td><img src="images/gondola.jpg" alt="Gondola cabins above a groomed run"></td>
+    <td><img src="images/gondola.jpg" alt="A gondola cabin with skiers inside and skis on the door"></td>
   </tr>
   <tr>
-    <td><img src="images/lift-station.jpg" alt="Two skiers on their way to a chairlift"></td>
+    <td><img src="images/lift-line.jpg" alt="Lines merging into rows of four at a chairlift"></td>
     <td><img src="images/ski-patrol.jpg" alt="Patrollers outside a ski patrol hut"></td>
   </tr>
 </table>
@@ -35,12 +35,22 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 - Tracks are saved when you quit. They stay until you choose fresh snow in the menu.
 - Moguls aren't modeled into the terrain. They build up on ungroomed runs where people keep turning.
 - Powder, corduroy and packed snow all ski differently.
-- 17 runs, 6 chairlifts and 2 gondolas, with about 1,180 m (3,870 ft) of vertical. You can ski the trees too.
-- Up to 800 other skiers who ride the lifts, stop to rest, run into each other and leave their own tracks. You can also turn them off.
+- 17 runs, 4 glades, 6 chairlifts and 2 gondolas, with about 1,180 m (3,870 ft) of vertical.
+- Up to 1,200 other skiers who wait in line, ride the lifts, look for fresh snow, run into each other and leave their own tracks. You can also turn them off.
 - Falls are simulated. Crash hard enough and you lose a ski and have to go get it.
 - If you don't want to track out a fresh mountain yourself, there's a skied-out one to start on.
 
 <p align="center"><img src="images/trail-map.jpg" alt="Trail map" width="60%"></p>
+
+## New in 1.1
+
+- Four glades, from easy to tight, marked on the trail map
+- Real lift lines, with four-seat chairs, eight-seat gondolas and a singles lane
+- Up to 1,200 other skiers, who now go looking for fresh snow
+- New ski and wind sounds, and new controller rumble
+- High and Ultra graphics run faster
+
+The full list is in the [release notes](https://github.com/noah-johnson/ski-game/releases/latest).
 
 ## Controls
 
@@ -64,7 +74,7 @@ A controller works best. Buttons below are for an Xbox controller, and the full 
 
 - Windows 10 or 11, 64-bit (tested on Windows 11)
 - A separate graphics card with Vulkan support and an up-to-date driver
-- About 2 GB of free memory
+- About 3 GB of free memory
 - About 400 MB of disk space
 - An Xbox-style controller, or keyboard and mouse
 
@@ -74,11 +84,11 @@ It has only been tested on an RTX 4080 Super so far, so the minimum card isn't k
 
 1. Download the zip from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
 2. Right-click it and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `Ski 1.0` folder and run `Ski.exe`. Keep all the files together.
+3. Open the `Ski 1.1` folder and run `Ski.exe`. Keep all the files together.
 
 If Windows says "Windows protected your PC", that's because the game isn't signed. Click **More info**, then **Run anyway**.
 
-To update, replace the folder with the new one. Your tracks and settings are kept in `%APPDATA%\Ski`. To remove the game, delete both folders.
+To update, delete the old game folder and extract the new one. Your tracks and settings are kept in `%APPDATA%\Ski`, so they stay. To remove the game, delete both folders.
 
 Found a bug? [Open an issue](https://github.com/noah-johnson/ski-game/issues) and include your graphics card and the game version.
 
