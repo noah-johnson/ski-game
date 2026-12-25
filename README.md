@@ -6,7 +6,7 @@ A 3D skiing game for Windows. Your tracks stay in the snow, so the mountain gets
 
 <p>
   <a href="https://github.com/noah-johnson/ski-game/releases/latest"><img src="images/download-button.png" alt="Download for Windows" width="260"></a><br>
-  <sub>Free, version 1.1.7, 302 MB</sub>
+  <sub>Free, version 1.1.11, 302 MB</sub>
 </p>
 
 https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
@@ -42,15 +42,14 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 
 <p align="center"><img src="images/trail-map.jpg" alt="Trail map" width="60%"></p>
 
-## New in 1.1.7
+## New in 1.1.11
 
-- Simpler snow drawing on Medium, and less processor work for the other skiers
-- System stats on F3, and a performance log you can switch on
-- You wait in the singles lane at the lifts
-- Speed builds a little quicker at low and medium speeds
-- The flat middle of West Bowl is a little steeper
+- The other skiers need much less processor time, which helps most when there are many of them
+- New powder spray that looks more like snow and hides less of the view
+- Falls move smoothly at every frame rate
+- Your last save is backed up
 
-The full list, and what came with 1.1, is in the [release notes](https://github.com/noah-johnson/ski-game/releases).
+The full list, and what came with earlier versions, is in the [release notes](https://github.com/noah-johnson/ski-game/releases).
 
 ## Controls
 
@@ -84,7 +83,7 @@ It's made on an RTX 4080 Super. It also runs on an RTX 3080 and an RX 9070 XT, b
 
 1. Download the zip from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
 2. Right-click it and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `Ski 1.1.7` folder and run `Ski.exe`. Keep all the files together.
+3. Open the `Ski 1.1.11` folder and run `Ski.exe`. Keep all the files together.
 
 If Windows says "Windows protected your PC", that's because the game isn't signed. Click **More info**, then **Run anyway**.
 
