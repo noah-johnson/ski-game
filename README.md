@@ -6,7 +6,7 @@ A 3D skiing game for Windows. Your tracks stay in the snow, so the mountain gets
 
 <p>
   <a href="https://github.com/noah-johnson/ski-game/releases/latest"><img src="images/download-button.png" alt="Download for Windows" width="260"></a><br>
-  <sub>Free, version 1.1, 302 MB</sub>
+  <sub>Free, version 1.1.7, 302 MB</sub>
 </p>
 
 https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
@@ -42,15 +42,15 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 
 <p align="center"><img src="images/trail-map.jpg" alt="Trail map" width="60%"></p>
 
-## New in 1.1
+## New in 1.1.7
 
-- Four glades, from easy to tight, marked on the trail map
-- Real lift lines, with four-seat chairs, eight-seat gondolas and a singles lane
-- Up to 1,200 other skiers, who now go looking for fresh snow
-- New ski and wind sounds, and new controller rumble
-- High and Ultra graphics run faster
+- Simpler snow drawing on Medium, and less processor work for the other skiers
+- System stats on F3, and a performance log you can switch on
+- You wait in the singles lane at the lifts
+- Speed builds a little quicker at low and medium speeds
+- The flat middle of West Bowl is a little steeper
 
-The full list is in the [release notes](https://github.com/noah-johnson/ski-game/releases/latest).
+The full list, and what came with 1.1, is in the [release notes](https://github.com/noah-johnson/ski-game/releases).
 
 ## Controls
 
@@ -78,19 +78,19 @@ A controller works best. Buttons below are for an Xbox controller, and the full 
 - About 400 MB of disk space
 - An Xbox-style controller, or keyboard and mouse
 
-It has only been tested on an RTX 4080 Super so far, so the minimum card isn't known yet. Graphics built into the processor were too slow. If the game runs slowly, try Low graphics and fewer skiers.
+It's made on an RTX 4080 Super. It also runs on an RTX 3080 and an RX 9070 XT, but Medium was slow on those in 1.1. The minimum card isn't known yet. Graphics built into the processor were too slow. If the game runs slowly, try Low graphics and fewer skiers.
 
 ## Install
 
 1. Download the zip from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
 2. Right-click it and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `Ski 1.1` folder and run `Ski.exe`. Keep all the files together.
+3. Open the `Ski 1.1.7` folder and run `Ski.exe`. Keep all the files together.
 
 If Windows says "Windows protected your PC", that's because the game isn't signed. Click **More info**, then **Run anyway**.
 
 To update, delete the old game folder and extract the new one. Your tracks and settings are kept in `%APPDATA%\Ski`, so they stay. To remove the game, delete both folders.
 
-Found a bug? [Open an issue](https://github.com/noah-johnson/ski-game/issues) and include your graphics card and the game version.
+Found a bug? [Open an issue](https://github.com/noah-johnson/ski-game/issues) and include your graphics card, processor and the game version.
 
 ## Credits
 
