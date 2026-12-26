@@ -25,8 +25,7 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
     <td><img src="images/gondola.jpg" alt="A gondola cabin with skiers inside and skis on the door"></td>
   </tr>
   <tr>
-    <td><img src="images/lift-line.jpg" alt="Lines merging into rows of four at a chairlift"></td>
-    <td><img src="images/ski-patrol.jpg" alt="Two patrollers bringing a toboggan down a run"></td>
+    <td colspan="2"><img src="images/lift-line.jpg" alt="Lines merging into rows of four at a chairlift"></td>
   </tr>
 </table>
 
