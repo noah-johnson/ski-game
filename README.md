@@ -6,7 +6,7 @@ Ski: Tracked Out is a 3D skiing game for Windows. Your tracks stay in the snow, 
 
 <p>
   <a href="https://github.com/noah-johnson/ski-game/releases/latest"><img src="images/download-button.png" alt="Download for Windows" width="260"></a><br>
-  <sub>Free, version 1.2, 224 MB</sub>
+  <sub>Free, version 1.4, 252 MB</sub>
 </p>
 
 https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
@@ -17,7 +17,7 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
     <td width="50%"><img src="images/own-line-in-powder.jpg" alt="A single track in untouched powder"></td>
   </tr>
   <tr>
-    <td><img src="images/skied-out-run.jpg" alt="A skied-out run from above"></td>
+    <td><img src="images/skied-out-run.jpg" alt="West Bowl, skied out"></td>
     <td><img src="images/moguls.jpg" alt="Skiing moguls"></td>
   </tr>
   <tr>
@@ -26,7 +26,7 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
   </tr>
   <tr>
     <td><img src="images/lift-line.jpg" alt="Lines merging into rows of four at a chairlift"></td>
-    <td><img src="images/ski-patrol.jpg" alt="Two patrollers bringing a toboggan down a run"></td>
+    <td><img src="images/ski-patrol.jpg" alt="A patroller bringing a toboggan down a run"></td>
   </tr>
 </table>
 
@@ -34,35 +34,41 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 
 - Tracks are saved when you quit. They stay until you choose fresh snow in the menu.
 - Moguls aren't modeled into the terrain. They build up on ungroomed runs where people keep turning.
-- Powder, corduroy and packed snow all ski differently.
+- Powder, corduroy and packed snow all ski differently. You choose how deep the powder is, from 20 to 120 cm.
+- Spins, flips, four grabs and four style moves, and a small terrain park to try them in.
+- First chair: be first in line at 9:00 on fresh snow, and ski one whole day until 4:00.
+- Ski with up to three friends on the same mountain, over the internet or at home.
 - 17 runs, 4 glades, 6 chairlifts and 2 gondolas, with about 1,180 m (3,870 ft) of vertical.
 - Up to 1,200 other skiers who wait in line, ride the lifts, look for fresh snow, run into each other and leave their own tracks. You can also turn them off.
+- Sun, overcast or flat light.
 - Falls are simulated. Crash hard enough and you lose a ski and have to go get it.
 - Pick your skier, hair and the colors of your outfit.
 - If you don't want to track out a fresh mountain yourself, there's a skied-out one to start on.
 
 <p align="center"><img src="images/trail-map.jpg" alt="Trail map" width="60%"></p>
 
-## New in 1.2
+## New in 1.4
 
-- The game is now called Ski: Tracked Out. The files are still named Ski
-- Pick your skier, hair and outfit colors, with a new helmet and goggles
-- New menus, and hints that show the buttons of your controller or keyboard
-- Move the speed, minimap and hints anywhere on the screen
-- Your skier stands and moves like an expert
-- Other skiers turn around moguls, and ski patrol works in teams with the toboggan
-- Snowier trees higher up, stands of pines, a deeper blue sky and worn snow around the lifts
-- Lift stations and towers have sounds
-- A smaller download
+- Ski with friends, up to four of you on one mountain
+- Grabs, style moves, faster spins and flips, and a small terrain park
+- First chair, a whole day on the mountain in two hours
+- Choose the snow depth and the weather
+- Softer landings in powder, wobbly ones when you come down crooked, and more natural falls
+- West Bowl is a real bowl: wide open and steeper
+- Two arrival lodges with roads and parked cars
+- Skip most of a lift ride by holding a button
+- A calmer first person view with your hands and poles in it
+- New boots, bindings and clothes that move in the wind
+- A redrawn trail map, and signs where you get off the lifts
 
 <table>
   <tr>
     <td width="50%"><img src="images/skier-menu.jpg" alt="The Skier page with hair, backpack and outfit colors"></td>
-    <td width="50%"><img src="images/move-the-hud.jpg" alt="Moving the minimap, with the speed and hints in places of their own"></td>
+    <td width="50%"><img src="images/arrival-lodge.jpg" alt="An arrival lodge with lit rooms behind a glass front"></td>
   </tr>
   <tr>
     <td>Pick your skier and the colors of your outfit.</td>
-    <td>Put the speed, minimap and hints wherever you like.</td>
+    <td>Skiers walk out of two new lodges at the bottom.</td>
   </tr>
 </table>
 
@@ -79,20 +85,34 @@ A controller works best. Buttons below are for an Xbox controller, and the full 
 | Brake | LT | S |
 | Jump | Hold and release A | Hold and release Space |
 | Spin, flip | Left stick | A, D, W, S |
+| Grab a ski | In the air, LB and right stick | In the air, 1 to 4 |
+| Style moves | In the air, RB and right stick | In the air, 5 to 8 |
 | Look around | Right stick | Drag the mouse |
 | Get on a lift | B | E |
+| Skip most of a lift ride | Hold A | Hold Space |
 | Trail map | View | Tab |
 | Change camera | X | C |
 | Free camera | D-pad up | V |
 | Back to the top | Hold Y | Hold R |
 | Pause | Menu | Esc |
 
+## Ski with friends
+
+This is new. It hasn't been tried between two homes yet, so expect some rough edges.
+
+1. One of you chooses **Ski with friends** in the menu, then **Open a mountain**, and sends the invite to the others.
+2. The others copy the invite, open the same page and choose **Join a friend**.
+
+Everyone needs the same version of the game. The mountain starts clean, has no other skiers and isn't saved. Your own tracks stay as they are.
+
+The invite holds the internet address of the home it comes from, so only send it to people you know. Some home routers won't let friends in. If yours doesn't, let someone else open the mountain.
+
 ## Requirements
 
 - Windows 10 or 11, 64-bit (tested on Windows 11)
 - A separate graphics card with Vulkan support and an up-to-date driver
 - About 4 GB of free memory
-- About 300 MB of disk space
+- About 325 MB of disk space
 - An Xbox-style controller, or keyboard and mouse
 
 It's made on an RTX 4080 Super. It also runs on an RTX 3080 and an RX 9070 XT, but Medium was slow on those in 1.1. The minimum card isn't known yet. Graphics built into the processor were too slow. If the game runs slowly, try Low graphics and fewer skiers.
@@ -101,11 +121,11 @@ It's made on an RTX 4080 Super. It also runs on an RTX 3080 and an RX 9070 XT, b
 
 1. Download the zip from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
 2. Right-click it and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `Ski 1.2` folder and run `Ski.exe`. Keep all the files together.
+3. Open the `Ski 1.4` folder and run `Ski.exe`. Keep all the files together.
 
 If Windows says "Windows protected your PC", that's because the game isn't signed. Click **More info**, then **Run anyway**.
 
-To update, delete the old game folder and extract the new one. Your tracks and settings are kept in `%APPDATA%\Ski`, so they stay. To remove the game, delete both folders.
+To update, delete the old game folder and extract the new one. Your settings are kept in `%APPDATA%\Ski`, so they stay. To remove the game, delete both folders.
 
 Found a bug? [Open an issue](https://github.com/noah-johnson/ski-game/issues) and include your graphics card, processor and the game version.
 
