@@ -6,7 +6,7 @@ Ski: Tracked Out is a 3D skiing game for Windows. Your tracks stay in the snow, 
 
 <p>
   <a href="https://github.com/noah-johnson/ski-game/releases/latest"><img src="images/download-button.png" alt="Download for Windows" width="260"></a><br>
-  <sub>Free, version 1.4.1, 252 MB</sub>
+  <sub>Free, version 1.4.2, 104 MB</sub>
 </p>
 
 https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 - Tracks are saved when you quit. They stay until you choose fresh snow in the menu.
 - Moguls aren't modeled into the terrain. They build up on ungroomed runs where people keep turning.
 - Powder, corduroy and packed snow all ski differently. You choose how deep the powder is, from 20 to 120 cm.
-- Spins, flips, four grabs and four style moves, and a small terrain park to try them in.
+- Spins, flips, four grabs and four style moves, and two terrain parks with jumps, rails and boxes.
 - First chair: be first in line at 9:00 on fresh snow, and ski one whole day until 4:00.
 - Ski with up to three friends on the same mountain, over the internet or at home.
 - 17 runs, 4 glades, 6 chairlifts and 2 gondolas, with about 1,180 m (3,870 ft) of vertical.
@@ -43,16 +43,18 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 - Sun, overcast or flat light.
 - Falls are simulated. Crash hard enough and you lose a ski and have to go get it.
 - Pick your skier, hair and the colors of your outfit.
-- If you don't want to track out a fresh mountain yourself, there's a skied-out one to start on.
+- Set how tracked out the mountain is before you start, from fresh snow to fully skied out.
 
 <p align="center"><img src="images/trail-map.jpg" alt="Trail map" width="60%"></p>
 
 ## New in 1.4
 
-1.4.1 fixes the hands on the poles and the snow at the top of West Bowl. To ski together, everyone needs 1.4.1.
+New in 1.4.2: a **Tracked out** slider, rails and boxes, a large terrain park, snow ramps at the top of every lift, and a much smaller download. To ski together, everyone needs 1.4.2.
+
+Since 1.4:
 
 - Ski with friends, up to four of you on one mountain
-- Grabs, style moves, faster spins and flips, and a small terrain park
+- Grabs, style moves, faster spins and flips, and a terrain park
 - First chair, a whole day on the mountain in two hours
 - Choose the snow depth and the weather
 - Softer landings in powder, wobbly ones when you come down crooked, and more natural falls
@@ -114,7 +116,7 @@ The invite holds the internet address of the home it comes from, so only send it
 - Windows 10 or 11, 64-bit (tested on Windows 11)
 - A separate graphics card with Vulkan support and an up-to-date driver
 - About 4 GB of free memory
-- About 325 MB of disk space
+- About 200 MB of disk space, and up to 200 MB more when the mountain is tracked out
 - An Xbox-style controller, or keyboard and mouse
 
 It's made on an RTX 4080 Super. It also runs on an RTX 3080 and an RX 9070 XT, but Medium was slow on those in 1.1. The minimum card isn't known yet. Graphics built into the processor were too slow. If the game runs slowly, try Low graphics and fewer skiers.
@@ -123,7 +125,7 @@ It's made on an RTX 4080 Super. It also runs on an RTX 3080 and an RX 9070 XT, b
 
 1. Download the zip from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
 2. Right-click it and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `Ski 1.4.1` folder and run `Ski.exe`. Keep all the files together.
+3. Open the `Ski 1.4.2` folder and run `Ski.exe`. Keep all the files together.
 
 If Windows says "Windows protected your PC", that's because the game isn't signed. Click **More info**, then **Run anyway**.
 
