@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
   </tr>
   <tr>
     <td><img src="images/tree-skiing.jpg" alt="Skiing between the trees"></td>
-    <td><img src="images/gondola.jpg" alt="A gondola cabin with skiers inside and skis on the door"></td>
+    <td><img src="images/gondola.jpg" alt="A gondola above the trees"></td>
   </tr>
   <tr>
     <td><img src="images/lift-line.jpg" alt="Lines merging into rows of four at a chairlift"></td>
