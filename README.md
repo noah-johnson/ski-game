@@ -6,7 +6,7 @@ Ski: Tracked Out is a 3D skiing game for Windows. Your tracks stay in the snow, 
 
 <p>
   <a href="https://github.com/noah-johnson/ski-game/releases/latest"><img src="images/download-button.png" alt="Download for Windows" width="260"></a><br>
-  <sub>Free, version 1.4.2, 104 MB</sub>
+  <sub>Free, version 1.4.7, 90 MB</sub>
 </p>
 
 https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
@@ -32,10 +32,11 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 
 ## What's in it
 
-- Tracks are saved when you quit. They stay until you choose fresh snow in the menu.
+- Tracks are saved when you quit. They stay until you clear them in the menu.
 - Moguls aren't modeled into the terrain. They build up on ungroomed runs where people keep turning.
 - Powder, corduroy and packed snow all ski differently. You choose how deep the powder is, from 20 to 120 cm.
 - Spins, flips, four grabs and four style moves, and two terrain parks with jumps, rails and boxes.
+- Watch your last run again with rewind and slow motion, see your line on the mountain, and save the runs you like.
 - First chair: be first in line at 9:00 on fresh snow, and ski one whole day until 4:00.
 - Ski with up to three friends on the same mountain, over the internet or at home.
 - 17 runs, 4 glades, 6 chairlifts and 2 gondolas, with about 1,180 m (3,870 ft) of vertical.
@@ -49,7 +50,9 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 
 ## New in 1.4
 
-New in 1.4.2: a **Tracked out** slider, rails and boxes, a large terrain park, snow ramps at the top of every lift, and a much smaller download. To ski together, everyone needs 1.4.2.
+New in 1.4.7: instant replay, a page where you can practice every trick, a guided first run, camera and controller settings, and an easier way to find your friends. To ski together, everyone needs 1.4.7.
+
+New in 1.4.2: a **Tracked out** slider, rails and boxes, a large terrain park, snow ramps at the top of every lift, and a much smaller download.
 
 Since 1.4:
 
@@ -67,11 +70,11 @@ Since 1.4:
 
 <table>
   <tr>
-    <td width="50%"><img src="images/skier-menu.jpg" alt="The Skier page with hair, backpack and outfit colors"></td>
+    <td width="50%"><img src="images/replay.jpg" alt="The replay with the line of a run in the colors of its speed, and its numbers"></td>
     <td width="50%"><img src="images/arrival-lodge.jpg" alt="An arrival lodge with lit rooms behind a glass front"></td>
   </tr>
   <tr>
-    <td>Pick your skier and the colors of your outfit.</td>
+    <td>Your line in the colors of your speed, with the numbers of the run.</td>
     <td>Skiers walk out of two new lodges at the bottom.</td>
   </tr>
 </table>
@@ -94,6 +97,7 @@ A controller works best. Buttons below are for an Xbox controller, and the full 
 | Look around | Right stick | Drag the mouse |
 | Get on a lift | B | E |
 | Skip most of a lift ride | Hold A | Hold Space |
+| Replay your last run | D-pad left | B |
 | Trail map | View | Tab |
 | Change camera | X | C |
 | Free camera | D-pad up | V |
@@ -104,7 +108,7 @@ A controller works best. Buttons below are for an Xbox controller, and the full 
 
 This is new. It hasn't been tried between two homes yet, so expect some rough edges.
 
-1. One of you chooses **Ski with friends** in the menu, then **Open a mountain**, and sends the invite to the others.
+1. One of you chooses **Game modes**, **Ski with friends** and **Open a mountain** in the menu, and sends the invite to the others.
 2. The others copy the invite, open the same page and choose **Join a friend**.
 
 Everyone needs the same version of the game. The mountain starts clean, has no other skiers and isn't saved. Your own tracks stay as they are.
@@ -114,18 +118,20 @@ The invite holds the internet address of the home it comes from, so only send it
 ## Requirements
 
 - Windows 10 or 11, 64-bit (tested on Windows 11)
-- A separate graphics card with Vulkan support and an up-to-date driver
+- A separate graphics card with Direct3D 12 or Vulkan support and an up-to-date driver
 - About 4 GB of free memory
-- About 200 MB of disk space, and up to 200 MB more when the mountain is tracked out
+- About 200 MB of disk space, and up to 600 MB more if you use the Tracked out slider
 - An Xbox-style controller, or keyboard and mouse
 
-It's made on an RTX 4080 Super. It also runs on an RTX 3080 and an RX 9070 XT, but Medium was slow on those in 1.1. The minimum card isn't known yet. Graphics built into the processor were too slow. If the game runs slowly, try Low graphics and fewer skiers.
+It's made on an RTX 4080 Super, the only card that Direct3D 12 has been tested on. Version 1.1 also ran on an RTX 3080 and an RX 9070 XT, but Medium was slow on those. The minimum card isn't known yet. Graphics built into the processor were too slow. If the game runs slowly, try Low graphics and fewer skiers.
 
 ## Install
 
 1. Download the zip from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
 2. Right-click it and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `Ski 1.4.2` folder and run `Ski.exe`. Keep all the files together.
+3. Open the `Ski 1.4.7` folder and run `Ski.exe`. Keep all the files together.
+
+If it doesn't start, crashes or shows a broken picture, install the newest graphics driver. If that doesn't help, add `--rendering-driver vulkan` to the target of a shortcut to `Ski.exe`. The steps are in the Read me that comes with the game.
 
 If Windows says "Windows protected your PC", that's because the game isn't signed. Click **More info**, then **Run anyway**.
 
