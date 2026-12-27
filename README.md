@@ -6,7 +6,7 @@ Ski: Tracked Out is a 3D skiing game for Windows. Your tracks stay in the snow, 
 
 <p>
   <a href="https://github.com/noah-johnson/ski-game/releases/latest"><img src="images/download-button.png" alt="Download for Windows" width="260"></a><br>
-  <sub>Free, version 1.4, 252 MB</sub>
+  <sub>Free, version 1.4.1, 252 MB</sub>
 </p>
 
 https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
@@ -48,6 +48,8 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 <p align="center"><img src="images/trail-map.jpg" alt="Trail map" width="60%"></p>
 
 ## New in 1.4
+
+1.4.1 fixes the hands on the poles and the snow at the top of West Bowl. To ski together, everyone needs 1.4.1.
 
 - Ski with friends, up to four of you on one mountain
 - Grabs, style moves, faster spins and flips, and a small terrain park
@@ -121,7 +123,7 @@ It's made on an RTX 4080 Super. It also runs on an RTX 3080 and an RX 9070 XT, b
 
 1. Download the zip from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
 2. Right-click it and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `Ski 1.4` folder and run `Ski.exe`. Keep all the files together.
+3. Open the `Ski 1.4.1` folder and run `Ski.exe`. Keep all the files together.
 
 If Windows says "Windows protected your PC", that's because the game isn't signed. Click **More info**, then **Run anyway**.
 
