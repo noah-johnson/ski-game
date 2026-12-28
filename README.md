@@ -6,7 +6,7 @@ Ski: Tracked Out is a 3D skiing game for Windows. Your tracks stay in the snow, 
 
 <p>
   <a href="https://github.com/noah-johnson/ski-game/releases/latest"><img src="images/download-button.png" alt="Download for Windows" width="260"></a><br>
-  <sub>Free, version 1.4.7, 90 MB</sub>
+  <sub>Free, version 1.4.8, 92 MB</sub>
 </p>
 
 https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
@@ -50,7 +50,9 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 
 ## New in 1.4
 
-New in 1.4.7: instant replay, a page where you can practice every trick, a guided first run, camera and controller settings, and an easier way to find your friends. To ski together, everyone needs 1.4.7.
+New in 1.4.8: new cliff rock, a calmer camera in moguls, clearer lift rides with friends and lift cables that cast a shadow. To ski together, everyone needs 1.4.8.
+
+New in 1.4.7: instant replay, a page where you can practice every trick, a guided first run, camera and controller settings, and an easier way to find your friends.
 
 New in 1.4.2: a **Tracked out** slider, rails and boxes, a large terrain park, snow ramps at the top of every lift, and a much smaller download.
 
@@ -106,14 +108,16 @@ A controller works best. Buttons below are for an Xbox controller, and the full 
 
 ## Ski with friends
 
-This is new. It hasn't been tried between two homes yet, so expect some rough edges.
+This is new, so expect some rough edges. It has worked between two homes.
 
 1. One of you chooses **Game modes**, **Ski with friends** and **Open a mountain** in the menu, and sends the invite to the others.
 2. The others copy the invite, open the same page and choose **Join a friend**.
 
 Everyone needs the same version of the game. The mountain starts clean, has no other skiers and isn't saved. Your own tracks stay as they are.
 
-The invite holds the internet address of the home it comes from, so only send it to people you know. Some home routers won't let friends in. If yours doesn't, let someone else open the mountain.
+The invite holds the internet address of the home it comes from, so only send it to people you know. Some home routers won't let friends in. If yours doesn't, let someone else open the mountain, or forward UDP port 27015 to your PC in the router's settings.
+
+[Tailscale](https://tailscale.com) should be an easier way that needs no port forwarding, but we haven't tried it. Everyone installs it and joins the same network. Whoever opens the mountain sends their Tailscale address, which starts with 100. The others copy only that address, open the **Ski with friends** page and paste it at **Join a friend**.
 
 ## Requirements
 
@@ -123,15 +127,15 @@ The invite holds the internet address of the home it comes from, so only send it
 - About 200 MB of disk space, and up to 600 MB more if you use the Tracked out slider
 - An Xbox-style controller, or keyboard and mouse
 
-It's made on an RTX 4080 Super, the only card that Direct3D 12 has been tested on. Version 1.1 also ran on an RTX 3080 and an RX 9070 XT, but Medium was slow on those. The minimum card isn't known yet. Graphics built into the processor were too slow. If the game runs slowly, try Low graphics and fewer skiers.
+It's made on an RTX 4080 Super. Version 1.1 also ran on an RTX 3080 and an RX 9070 XT, but Medium was slow on those. The minimum card isn't known yet. Graphics built into the processor were too slow. If the game runs slowly, try Low graphics and fewer skiers.
 
 ## Install
 
 1. Download the zip from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
 2. Right-click it and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `Ski 1.4.7` folder and run `Ski.exe`. Keep all the files together.
+3. Open the `Ski 1.4.8` folder and run `Ski.exe`. Keep all the files together.
 
-If it doesn't start, crashes or shows a broken picture, install the newest graphics driver. If that doesn't help, add `--rendering-driver vulkan` to the target of a shortcut to `Ski.exe`. The steps are in the Read me that comes with the game.
+If it doesn't start, crashes, shows a broken picture or runs much slower than an older version, install the newest graphics driver. If that doesn't help, add `--rendering-driver vulkan` to the target of a shortcut to `Ski.exe`. The steps are in the Read me that comes with the game.
 
 If Windows says "Windows protected your PC", that's because the game isn't signed. Click **More info**, then **Run anyway**.
 
