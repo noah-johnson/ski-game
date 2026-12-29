@@ -2,11 +2,12 @@
   <img src="images/banner.jpg" alt="Ski: Tracked Out" width="100%">
 </p>
 
-Ski: Tracked Out is a 3D skiing game for Windows. Your tracks stay in the snow, so the mountain gets more skied out with every run you take.
+Ski: Tracked Out is a 3D skiing game for Windows and Linux. Your tracks stay in the snow, so the mountain gets more skied out with every run you take.
 
 <p>
   <a href="https://github.com/noah-johnson/ski-game/releases/latest"><img src="images/download-button.png" alt="Download for Windows" width="260"></a><br>
-  <sub>Free, version 1.4.8, 92 MB</sub>
+  <sub>Free, version 1.5, 110 MB</sub><br>
+  <sub><a href="https://github.com/noah-johnson/ski-game/releases/latest">Also for Linux</a>, 101 MB</sub>
 </p>
 
 https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
@@ -39,18 +40,44 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 - Watch your last run again with rewind and slow motion, see your line on the mountain, and save the runs you like.
 - First chair: be first in line at 9:00 on fresh snow, and ski one whole day until 4:00.
 - Ski with up to three friends on the same mountain, over the internet or at home.
-- 17 runs, 4 glades, 6 chairlifts and 2 gondolas, with about 1,180 m (3,870 ft) of vertical.
+- 26 runs, 5 glades, 8 chairlifts and 2 gondolas, with about 1,180 m (3,870 ft) of vertical.
 - Up to 1,200 other skiers who wait in line, ride the lifts, look for fresh snow, run into each other and leave their own tracks. You can also turn them off.
 - Sun, overcast or flat light.
 - Falls are simulated. Crash hard enough and you lose a ski and have to go get it.
 - Pick your skier, hair and the colors of your outfit.
 - Set how tracked out the mountain is before you start, from fresh snow to fully skied out.
+- Play in a window, borderless or full screen, on the monitor you choose.
 
 <p align="center"><img src="images/trail-map.jpg" alt="Trail map" width="60%"></p>
 
-## New in 1.4
+## New in 1.5
 
-New in 1.4.8: new cliff rock, a calmer camera in moguls, clearer lift rides with friends and lift cables that cast a shadow. To ski together, everyone needs 1.4.8.
+To ski together, everyone needs 1.5.
+
+- Far Side: a new chair and a steep open bowl below the summit, with a rim along each side of its top
+- Sawback, a groomed black along a ridge, with Cellar Door off its side, the blue Hollow Line and the glade Hush
+- Spark, a new chair that laps both terrain parks
+- A Linux version beside the Windows one
+- Display settings: Windowed, Borderless or Full screen, monitor and vertical sync
+- Hard stops on steep ground work much better, and there is less spray in moguls
+- 100 on the Tracked out slider is really skied out
+- With friends: watch a friend while you ride a lift, join the same friend again with one press, and carry on with the mountain you skied together last time
+- One clear sign at each junction, two warming huts and a fire corner
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/far-side.jpg" alt="Skiing into Far Side's open bowl, with its chairlift on the right"></td>
+    <td width="50%"><img src="images/sawback.jpg" alt="Fresh corduroy along the ridge of Sawback"></td>
+  </tr>
+  <tr>
+    <td>Far Side's bowl. Drop in anywhere off the rims.</td>
+    <td>Sawback, groomed along a ridge.</td>
+  </tr>
+</table>
+
+## Earlier in 1.4
+
+New in 1.4.8: new cliff rock, a calmer camera in moguls, clearer lift rides with friends and lift cables that cast a shadow.
 
 New in 1.4.7: instant replay, a page where you can practice every trick, a guided first run, camera and controller settings, and an easier way to find your friends.
 
@@ -101,6 +128,7 @@ A controller works best. Buttons below are for an Xbox controller, and the full 
 | Skip most of a lift ride | Hold A | Hold Space |
 | Replay your last run | D-pad left | B |
 | Trail map | View | Tab |
+| Window or full screen | | F11 |
 | Change camera | X | C |
 | Free camera | D-pad up | V |
 | Back to the top | Hold Y | Hold R |
@@ -113,7 +141,11 @@ This is new, so expect some rough edges. It has worked between two homes.
 1. One of you chooses **Game modes**, **Ski with friends** and **Open a mountain** in the menu, and sends the invite to the others.
 2. The others copy the invite, open the same page and choose **Join a friend**.
 
-Everyone needs the same version of the game. The mountain starts clean, has no other skiers and isn't saved. Your own tracks stay as they are.
+Everyone needs the same version of the game. Windows and Linux should be able to ski together, but that hasn't been tried between two homes yet. The mountain starts clean and has no other skiers. Your own tracks stay as they are.
+
+The last mountain you skied together is kept. Next time, any of you can choose **Carry on with last time's mountain**, and the others get all of its tracks. Opening a clean mountain or joining a friend replaces it. To go back to a friend whose mountain is open, choose **Join again** with their name.
+
+On a lift, or while you stand still, D-pad left (B on the keyboard) shows you what a friend is doing.
 
 The invite holds the internet address of the home it comes from, so only send it to people you know. Some home routers won't let friends in. If yours doesn't, let someone else open the mountain, or forward UDP port 27015 to your PC in the router's settings.
 
@@ -124,20 +156,38 @@ The invite holds the internet address of the home it comes from, so only send it
 - Windows 10 or 11, 64-bit (tested on Windows 11)
 - A separate graphics card with Direct3D 12 or Vulkan support and an up-to-date driver
 - About 4 GB of free memory
-- About 200 MB of disk space, and up to 600 MB more if you use the Tracked out slider
+- About 200 MB of disk space, and up to 1 GB more if you use the Tracked out slider
 - An Xbox-style controller, or keyboard and mouse
 
-It's made on an RTX 4080 Super. Version 1.1 also ran on an RTX 3080 and an RX 9070 XT, but Medium was slow on those. The minimum card isn't known yet. Graphics built into the processor were too slow. If the game runs slowly, try Low graphics and fewer skiers.
+On Linux:
+
+- 64-bit Linux (x86_64) from about 2019 on, with X11 or Wayland
+- A separate graphics card with Vulkan support and an up-to-date driver (Mesa, or NVIDIA's own)
+- Memory, disk space and controller as above
+
+It's made on an RTX 4080 Super. Version 1.1 also ran on an RTX 3080 and an RX 9070 XT, but Medium was slow on those. The minimum card isn't known yet. Graphics built into the processor were too slow. If the game runs slowly, try Low graphics and fewer skiers. Full screen on the Display page can give a few FPS more than Borderless. The Linux version has been tried on one PC so far.
 
 ## Install
 
+### Windows
+
 1. Download the zip from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
 2. Right-click it and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `Ski 1.4.8` folder and run `Ski.exe`. Keep all the files together.
+3. Open the `Ski 1.5` folder and run `Ski.exe`. Keep all the files together.
 
 If it doesn't start, crashes, shows a broken picture or runs much slower than an older version, install the newest graphics driver. If that doesn't help, add `--rendering-driver vulkan` to the target of a shortcut to `Ski.exe`. The steps are in the Read me that comes with the game.
 
 If Windows says "Windows protected your PC", that's because the game isn't signed. Click **More info**, then **Run anyway**.
+
+### Linux
+
+1. Download `Ski.1.5.Linux.tar.gz` from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
+2. Extract it: `tar -xzf Ski.1.5.Linux.tar.gz`
+3. Open the `Ski 1.5` folder and run `Ski.x86_64`. Keep all the files together.
+
+It needs no Steam and no Proton. If it doesn't start, run it from a terminal to see why. Your settings are kept in `~/.local/share/Ski`.
+
+### Updating
 
 To update, delete the old game folder and extract the new one. Your settings are kept in `%APPDATA%\Ski`, so they stay. To remove the game, delete both folders.
 
