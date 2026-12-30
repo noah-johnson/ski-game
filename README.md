@@ -6,8 +6,8 @@ Ski: Tracked Out is a 3D skiing game for Windows and Linux. Your tracks stay in 
 
 <p>
   <a href="https://github.com/noah-johnson/ski-game/releases/latest"><img src="images/download-button.png" alt="Download for Windows" width="260"></a><br>
-  <sub>Free, version 1.5.1, 122 MB</sub><br>
-  <sub><a href="https://github.com/noah-johnson/ski-game/releases/latest">Also for Linux</a>, 112 MB</sub>
+  <sub>Free, version 1.5.2, 129 MB</sub><br>
+  <sub><a href="https://github.com/noah-johnson/ski-game/releases/latest">Also for Linux</a>, 116 MB</sub>
 </p>
 
 https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
@@ -51,9 +51,19 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 
 <p align="center"><img src="images/trail-map.jpg" alt="Trail map" width="60%"></p>
 
-## New in 1.5.1
+## New in 1.5.2
 
-To ski together, everyone needs 1.5.1.
+To ski together, everyone needs 1.5.2. You download this version by hand once more. From the next one on, the game updates from its own menu.
+
+- The game runs smoother on every graphics level, and Low is much lighter
+- The game starts faster, most of all the first time
+- New snow spray: one fine, soft mist, and only a wisp when you carve cleanly on groomed snow
+- Shorter pauses when you close the menu, skip a lift ride or go to another mountain
+- The menu shows when a new version is out and installs it for you
+
+## Earlier in 1.5
+
+New in 1.5.1:
 
 - Your track in powder shows a line for each ski
 - Save this spot, and go back to it with the same direction and speed
@@ -63,7 +73,7 @@ To ski together, everyone needs 1.5.1.
 - More skating on flat groomed runs, and more speed on gentle ones
 - Many fixes: smoother new roads, cleaner corduroy, steadier cable shadows, fairer trees and park jumps, and tidier lift lines
 
-## Earlier in 1.5
+New in 1.5:
 
 - Far Side: a new chair and a steep open bowl below the summit, with a rim along each side of its top
 - Sawback, a groomed black along a ridge, with Cellar Door off its side, the blue Hollow Line and the glade Hush
@@ -187,7 +197,7 @@ It's made on an RTX 4080 Super. Version 1.1 also ran on an RTX 3080 and an RX 90
 
 1. Download the zip from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
 2. Right-click it and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `Ski 1.5.1` folder and run `Ski.exe`. Keep all the files together.
+3. Open the `Ski 1.5.2` folder and run `Ski.exe`. Keep all the files together.
 
 If it doesn't start, crashes, shows a broken picture or runs much slower than an older version, install the newest graphics driver. If that doesn't help, add `--rendering-driver vulkan` to the target of a shortcut to `Ski.exe`. The steps are in the Read me that comes with the game.
 
@@ -195,15 +205,17 @@ If Windows says "Windows protected your PC", that's because the game isn't signe
 
 ### Linux
 
-1. Download `Ski.1.5.1.Linux.tar.gz` from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
-2. Extract it: `tar -xzf Ski.1.5.1.Linux.tar.gz`
-3. Open the `Ski 1.5.1` folder and run `Ski.x86_64`. Keep all the files together.
+1. Download `Ski.1.5.2.Linux.tar.gz` from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
+2. Extract it: `tar -xzf Ski.1.5.2.Linux.tar.gz`
+3. Open the `Ski 1.5.2` folder and run `Ski.x86_64`. Keep all the files together.
 
 It needs no Steam and no Proton. If it doesn't start, run it from a terminal to see why. Your settings are kept in `~/.local/share/Ski`.
 
 ### Updating
 
-To update, delete the old game folder and extract the new one. Your settings are kept in `%APPDATA%\Ski`, so they stay. Reports you saved are in the game folder, so keep the ones you still want first. To remove the game, delete both folders.
+From 1.5.2 on, the menu shows a line when a new version is out. One press downloads it, checks it and opens the game again, and if the new version doesn't start, the old one comes back. It needs about 750 MB of free disk space for a moment. For this the game asks GitHub once after each start which version is the newest, and it sends nothing about you or your computer.
+
+To update by hand, or from 1.5.1 and older, delete the old game folder and extract the new one. Your settings are kept in `%APPDATA%\Ski`, so they stay. Reports you saved are in the game folder, so keep the ones you still want first. To remove the game, delete both folders.
 
 Found a bug? [Open an issue](https://github.com/noah-johnson/ski-game/issues) and include your graphics card, processor and the game version. If something looked wrong while you were skiing, press D-pad right or F8 right after it. The game saves the last 10 seconds as a zip, which you find under **Settings**, **Graphics**, **Show the reports**. It holds a short film, a picture and numbers about your skiing and settings, and no names. The game never sends it by itself.
 
