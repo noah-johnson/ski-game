@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 <table>
   <tr>
     <td width="50%"><img src="images/summit-view.jpg" alt="View from the summit"></td>
-    <td width="50%"><img src="images/own-line-in-powder.jpg" alt="A single track in untouched powder"></td>
+    <td width="50%"><img src="images/own-line-in-powder.jpg" alt="A fresh line in untouched powder, with a track for each ski"></td>
   </tr>
   <tr>
     <td><img src="images/skied-out-run.jpg" alt="West Bowl, skied out"></td>
@@ -55,6 +55,7 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 
 To ski together, everyone needs 1.5.1.
 
+- Your track in powder shows a line for each ski
 - Save this spot, and go back to it with the same direction and speed
 - A report button that saves the last 10 seconds when something looks wrong
 - The game starts faster
