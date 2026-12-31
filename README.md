@@ -6,8 +6,8 @@ Ski: Tracked Out is a 3D skiing game for Windows and Linux. Your tracks stay in 
 
 <p>
   <a href="https://github.com/noah-johnson/ski-game/releases/latest"><img src="images/download-button.png" alt="Download for Windows" width="260"></a><br>
-  <sub>Free, version 1.5.2, 129 MB</sub><br>
-  <sub><a href="https://github.com/noah-johnson/ski-game/releases/latest">Also for Linux</a>, 116 MB</sub>
+  <sub>Free, version 1.5.3, 130 MB</sub><br>
+  <sub><a href="https://github.com/noah-johnson/ski-game/releases/latest">Also for Linux</a>, 117 MB</sub>
 </p>
 
 https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
@@ -51,17 +51,26 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 
 <p align="center"><img src="images/trail-map.jpg" alt="Trail map" width="60%"></p>
 
-## New in 1.5.2
+## New in 1.5.3
 
-To ski together, everyone needs 1.5.2. You download this version by hand once more. From the next one on, the game updates from its own menu.
+To ski together, everyone needs 1.5.3. In 1.5.2 the menu offers you the update. From older versions, you download it by hand once more.
+
+- Changing the snow depth or the mountain no longer crashes the game on Windows
+- With friends, the lines you ski while the connection is gone stay and reach the others, and lines arrive in time on a slow connection
+- First person no longer shows the open ends of your sleeves
+- The buttons for getting up no longer stop you while you ski
+- Cleaner edges on ski tracks, most of all on Low
+- The game runs a little faster on every graphics level, and there are fewer short pauses
+
+## Earlier in 1.5
+
+New in 1.5.2:
 
 - The game runs smoother on every graphics level, and Low is much lighter
 - The game starts faster, most of all the first time
 - New snow spray: one fine, soft mist, and only a wisp when you carve cleanly on groomed snow
 - Shorter pauses when you close the menu, skip a lift ride or go to another mountain
 - The menu shows when a new version is out and installs it for you
-
-## Earlier in 1.5
 
 New in 1.5.1:
 
@@ -197,7 +206,7 @@ It's made on an RTX 4080 Super. Version 1.1 also ran on an RTX 3080 and an RX 90
 
 1. Download the zip from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
 2. Right-click it and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `Ski 1.5.2` folder and run `Ski.exe`. Keep all the files together.
+3. Open the `Ski 1.5.3` folder and run `Ski.exe`. Keep all the files together.
 
 If it doesn't start, crashes, shows a broken picture or runs much slower than an older version, install the newest graphics driver. If that doesn't help, add `--rendering-driver vulkan` to the target of a shortcut to `Ski.exe`. The steps are in the Read me that comes with the game.
 
@@ -205,9 +214,9 @@ If Windows says "Windows protected your PC", that's because the game isn't signe
 
 ### Linux
 
-1. Download `Ski.1.5.2.Linux.tar.gz` from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
-2. Extract it: `tar -xzf Ski.1.5.2.Linux.tar.gz`
-3. Open the `Ski 1.5.2` folder and run `Ski.x86_64`. Keep all the files together.
+1. Download `Ski.1.5.3.Linux.tar.gz` from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
+2. Extract it: `tar -xzf Ski.1.5.3.Linux.tar.gz`
+3. Open the `Ski 1.5.3` folder and run `Ski.x86_64`. Keep all the files together.
 
 It needs no Steam and no Proton. If it doesn't start, run it from a terminal to see why. Your settings are kept in `~/.local/share/Ski`.
 
