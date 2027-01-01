@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="images/banner.jpg" alt="Ski: Tracked Out" width="100%">
+  <img src="images/banner.jpg" alt="Skied Out" width="100%">
 </p>
 
-Ski: Tracked Out is a 3D skiing game for Windows and Linux. Your tracks stay in the snow, so the mountain gets more skied out with every run you take.
+Skied Out is a 3D skiing game for Windows and Linux. Your tracks stay in the snow, so the mountain gets more skied out with every run you take.
 
 <p>
   <a href="https://github.com/noah-johnson/ski-game/releases/latest"><img src="images/download-button.png" alt="Download for Windows" width="260"></a><br>
-  <sub>Free, version 1.5.3, 130 MB</sub><br>
-  <sub><a href="https://github.com/noah-johnson/ski-game/releases/latest">Also for Linux</a>, 117 MB</sub>
+  <sub>Free, version 1.5.4, 135 MB</sub><br>
+  <sub><a href="https://github.com/noah-johnson/ski-game/releases/latest">Also for Linux</a>, 118 MB</sub>
 </p>
 
 https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
@@ -38,11 +38,13 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 - Powder, corduroy and packed snow all ski differently. You choose how deep the powder is, from 20 to 120 cm.
 - Spins, flips, four grabs and four style moves, and two terrain parks with jumps, rails and boxes.
 - Watch your last run again with rewind and slow motion, see your line on the mountain, and save the runs you like.
-- First chair: be first in line at 9:00 on fresh snow, and ski one whole day until 4:00.
+- Powder Day: fresh snow and one whole day until 4:00. Be first in line at 9:00 or sleep in, pick your lift, and earn points for untouched snow.
+- The trail map ticks off the runs and glades you have skied.
 - Ski with up to three friends on the same mountain, over the internet or at home.
 - 26 runs, 5 glades, 8 chairlifts and 2 gondolas, with about 1,180 m (3,870 ft) of vertical.
-- Up to 1,200 other skiers who wait in line, ride the lifts, look for fresh snow, run into each other and leave their own tracks. You can also turn them off.
+- Up to 2,400 other skiers who wait in line, ride the lifts, look for fresh snow, run into each other and leave their own tracks. You can also turn them off.
 - Sun, overcast or flat light.
+- Go inside the gondola lodges.
 - Falls are simulated. Crash hard enough and you lose a ski and have to go get it.
 - Pick your skier, hair and the colors of your outfit.
 - Save a spot on the mountain and go back to it as often as you like.
@@ -51,9 +53,36 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 
 <p align="center"><img src="images/trail-map.jpg" alt="Trail map" width="60%"></p>
 
-## New in 1.5.3
+## New in 1.5.4
 
-To ski together, everyone needs 1.5.3. In 1.5.2 the menu offers you the update. From older versions, you download it by hand once more.
+The game has a new name. It was called Ski: Tracked Out before. To ski together, everyone needs 1.5.4. In 1.5.2 and 1.5.3 the menu offers you the update. From older versions, you download it by hand once more.
+
+- Powder Day, which was called First chair: pick your lift and how early you show up
+- Points for fresh snow, tricks and cliff jumps on a Powder Day
+- Ticks on the trail map for every run and glade you have skied
+- Pick a run on the trail map to go to its top, on your own mountain
+- Go inside the gondola lodges
+- Up to 2,400 other skiers on strong PCs
+- Other skiers go to shorter lift lines more often
+- Hard carves cost speed, skis get light between turns, and turns in powder go deeper
+- New lodges, lift stations, chairs, gondola cabins, skis and clothes, and new lift sounds
+- Sharper lines in powder, a deeper sky, and a denser forest in the distance on High and Ultra
+- Ski tracks no longer come out broken on some AMD graphics
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/log-lodge.jpg" alt="A log lodge with snow on its roof beside the gondola"></td>
+    <td width="50%"><img src="images/inside-lodge.jpg" alt="The hall inside a lodge, with a fireplace and a view of the mountain"></td>
+  </tr>
+  <tr>
+    <td>The new log lodges.</td>
+    <td>Inside, with the mountain in the windows.</td>
+  </tr>
+</table>
+
+## Earlier in 1.5
+
+New in 1.5.3:
 
 - Changing the snow depth or the mountain no longer crashes the game on Windows
 - With friends, the lines you ski while the connection is gone stay and reach the others, and lines arrive in time on a slow connection
@@ -61,8 +90,6 @@ To ski together, everyone needs 1.5.3. In 1.5.2 the menu offers you the update. 
 - The buttons for getting up no longer stop you while you ski
 - Cleaner edges on ski tracks, most of all on Low
 - The game runs a little faster on every graphics level, and there are fewer short pauses
-
-## Earlier in 1.5
 
 New in 1.5.2:
 
@@ -117,7 +144,7 @@ Since 1.4:
 
 - Ski with friends, up to four of you on one mountain
 - Grabs, style moves, faster spins and flips, and a terrain park
-- First chair, a whole day on the mountain in two hours
+- First chair, now called Powder Day: a whole day on the mountain in two hours
 - Choose the snow depth and the weather
 - Softer landings in powder, wobbly ones when you come down crooked, and more natural falls
 - West Bowl is a real bowl: wide open and steeper
@@ -154,7 +181,7 @@ A controller works best. Buttons below are for an Xbox controller, and the full 
 | Grab a ski | In the air, LB and right stick | In the air, 1 to 4 |
 | Style moves | In the air, RB and right stick | In the air, 5 to 8 |
 | Look around | Right stick | Drag the mouse |
-| Get on a lift | B | E |
+| Get on a lift, go inside a lodge | B | E |
 | Skip most of a lift ride | Hold A | Hold Space |
 | Replay your last run | D-pad left | B |
 | Trail map | View | Tab |
@@ -206,7 +233,7 @@ It's made on an RTX 4080 Super. Version 1.1 also ran on an RTX 3080 and an RX 90
 
 1. Download the zip from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
 2. Right-click it and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `Ski 1.5.3` folder and run `Ski.exe`. Keep all the files together.
+3. Open the `Ski 1.5.4` folder and run `Ski.exe`. Keep all the files together.
 
 If it doesn't start, crashes, shows a broken picture or runs much slower than an older version, install the newest graphics driver. If that doesn't help, add `--rendering-driver vulkan` to the target of a shortcut to `Ski.exe`. The steps are in the Read me that comes with the game.
 
@@ -214,9 +241,9 @@ If Windows says "Windows protected your PC", that's because the game isn't signe
 
 ### Linux
 
-1. Download `Ski.1.5.3.Linux.tar.gz` from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
-2. Extract it: `tar -xzf Ski.1.5.3.Linux.tar.gz`
-3. Open the `Ski 1.5.3` folder and run `Ski.x86_64`. Keep all the files together.
+1. Download `Ski.1.5.4.Linux.tar.gz` from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
+2. Extract it: `tar -xzf Ski.1.5.4.Linux.tar.gz`
+3. Open the `Ski 1.5.4` folder and run `Ski.x86_64`. Keep all the files together.
 
 It needs no Steam and no Proton. If it doesn't start, run it from a terminal to see why. Your settings are kept in `~/.local/share/Ski`.
 
@@ -234,6 +261,4 @@ Made by [Noah](https://github.com/noah-johnson) using Claude, in [Godot](https:/
 
 The terrain is based on real elevation data, made steeper. 3DEP data courtesy of the U.S. Geological Survey. The runs, lifts and names are made up.
 
-Lift station sounds from a [recording](https://freesound.org/s/631815/) by Dan_AudioFile ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), edited.
-
-Fonts: TeX Gyre Heros by B. Jackowski and J. M. Nowacki (GUST Font License) and Barlow Condensed by Jeremy Tribby (SIL Open Font License).
+Fonts: TeX Gyre Heros by B. Jackowski and J. M. Nowacki (GUST Font License) and Barlow Condensed by Jeremy Tribby and Zilla Slab by Mozilla (both SIL Open Font License).
