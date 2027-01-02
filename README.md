@@ -6,8 +6,8 @@ Skied Out is a 3D skiing game for Windows and Linux. Your tracks stay in the sno
 
 <p>
   <a href="https://github.com/noah-johnson/ski-game/releases/latest"><img src="images/download-button.png" alt="Download for Windows" width="260"></a><br>
-  <sub>Free, version 1.5.4, 135 MB</sub><br>
-  <sub><a href="https://github.com/noah-johnson/ski-game/releases/latest">Also for Linux</a>, 118 MB</sub>
+  <sub>Free, version 1.6, 200 MB</sub><br>
+  <sub><a href="https://github.com/noah-johnson/ski-game/releases/latest">Also for Linux</a>, 174 MB</sub>
 </p>
 
 https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
@@ -35,14 +35,15 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 
 - Tracks are saved when you quit. They stay until you clear them in the menu.
 - Moguls aren't modeled into the terrain. They build up on ungroomed runs where people keep turning.
-- Powder, corduroy and packed snow all ski differently. You choose how deep the powder is, from 20 to 120 cm.
+- Powder, corduroy and packed snow all ski differently. You choose how deep the powder is, from 6 to 48 inches (15 to 120 cm).
 - Spins, flips, four grabs and four style moves, and two terrain parks with jumps, rails and boxes.
 - Watch your last run again with rewind and slow motion, see your line on the mountain, and save the runs you like.
-- Powder Day: fresh snow and one whole day until 4:00. Be first in line at 9:00 or sleep in, pick your lift, and earn points for untouched snow.
+- Powder Day: fresh snow and a day on the mountain in 30 minutes, 1 hour or 2 hours. Be first in line at 9:00 or sleep in, pick your lift, and earn points for untouched snow, tricks, cliffs and trees. Points bring tokens for quick travel. Stop whenever you like and go on with the day later.
+- Run guide: pick a run at the top of a lift and follow a line on the snow down it.
 - The trail map ticks off the runs and glades you have skied.
 - Ski with up to three friends on the same mountain, over the internet or at home.
-- 26 runs, 5 glades, 8 chairlifts and 2 gondolas, with about 1,180 m (3,870 ft) of vertical.
-- Up to 2,400 other skiers who wait in line, ride the lifts, look for fresh snow, run into each other and leave their own tracks. You can also turn them off.
+- 50 runs, 16 glades, 11 chairlifts and 2 gondolas, with about 1,180 m (3,870 ft) of vertical.
+- Up to 2,500 other skiers who wait in line, ride the lifts, look for fresh snow, run into each other and leave their own tracks. You can also turn them off.
 - Sun, overcast or flat light.
 - Go inside the gondola lodges.
 - Falls are simulated. Crash hard enough and you lose a ski and have to go get it.
@@ -53,10 +54,30 @@ https://github.com/user-attachments/assets/2e368b3c-c072-4d9e-8bad-543f536f7047
 
 <p align="center"><img src="images/trail-map.jpg" alt="Trail map" width="60%"></p>
 
-## New in 1.5.4
+## New in 1.6
 
-The game has a new name. It was called Ski: Tracked Out before. To ski together, everyone needs 1.5.4. In 1.5.2 and 1.5.3 the menu offers you the update. From older versions, you download it by hand once more.
+To ski together, everyone needs 1.6. From 1.5.2 on, the menu offers you the update. From older versions, you download it by hand once more.
 
+- Three new chairlifts, 24 new runs and 11 new glades, with a second open bowl beside Far Side
+- The first double black diamonds, 12 of them
+- Run guide: a line on the snow that leads you down the run you pick
+- Powder Days of 30 minutes, 1 hour or 2 hours, which you can leave and go on with later
+- Tokens for every 100 points, for quick travel, back to the top or skipping a lift ride
+- More float in powder, and quicker flips and spins
+- Landings that feel different in powder and on packed snow
+- Other skiers spread out over the quieter runs
+- Smoother lines in powder, yours and everybody else's
+- New trail signs, map boards and ski designs, and softer ski sounds
+- Lift stations, gondola cabins and signs in charcoal and gold
+- Tidier settings
+
+<p align="center"><img src="images/night-owl-bowl.jpg" alt="The two open bowls, Far Side on the left and Night Owl on the right" width="80%"></p>
+
+## Earlier in 1.5
+
+New in 1.5.4:
+
+- A new name. The game was called Ski: Tracked Out before
 - Powder Day, which was called First chair: pick your lift and how early you show up
 - Points for fresh snow, tricks and cliff jumps on a Powder Day
 - Ticks on the trail map for every run and glade you have skied
@@ -71,7 +92,7 @@ The game has a new name. It was called Ski: Tracked Out before. To ski together,
 
 <table>
   <tr>
-    <td width="50%"><img src="images/log-lodge.jpg" alt="A log lodge with snow on its roof beside the gondola"></td>
+    <td width="50%"><img src="images/log-lodge.jpg" alt="Basin Lodge, a log lodge with snow on its roof"></td>
     <td width="50%"><img src="images/inside-lodge.jpg" alt="The hall inside a lodge, with a fireplace and a view of the mountain"></td>
   </tr>
   <tr>
@@ -79,8 +100,6 @@ The game has a new name. It was called Ski: Tracked Out before. To ski together,
     <td>Inside, with the mountain in the windows.</td>
   </tr>
 </table>
-
-## Earlier in 1.5
 
 New in 1.5.3:
 
@@ -184,6 +203,7 @@ A controller works best. Buttons below are for an Xbox controller, and the full 
 | Get on a lift, go inside a lodge | B | E |
 | Skip most of a lift ride | Hold A | Hold Space |
 | Replay your last run | D-pad left | B |
+| Run guide, at the top of a lift | Tap LB | T |
 | Trail map | View | Tab |
 | Window or full screen | | F11 |
 | Change camera | X | C |
@@ -203,7 +223,7 @@ This is new, so expect some rough edges. It has worked between two homes.
 
 Everyone needs the same version of the game. Windows and Linux should be able to ski together, but that hasn't been tried between two homes yet. The mountain starts clean and has no other skiers. Your own tracks stay as they are.
 
-The last mountain you skied together is kept. Next time, any of you can choose **Carry on with last time's mountain**, and the others get all of its tracks. Opening a clean mountain or joining a friend replaces it. To go back to a friend whose mountain is open, choose **Join again** with their name.
+The last mountain you skied together is kept. Next time, any of you can choose **Carry on with last time's mountain**, and the others get all of its tracks. Opening a clean mountain or joining a friend replaces it. To go back to a friend whose mountain is open, choose **Join ... again** with their name in it.
 
 On a lift, or while you stand still, D-pad left (B on the keyboard) shows you what a friend is doing.
 
@@ -216,7 +236,7 @@ The invite holds the internet address of the home it comes from, so only send it
 - Windows 10 or 11, 64-bit (tested on Windows 11)
 - A separate graphics card with Direct3D 12 or Vulkan support and an up-to-date driver
 - About 4 GB of free memory
-- About 200 MB of disk space, and up to 1 GB more if you use the Tracked out slider
+- About 300 MB of disk space, and up to 1.5 GB more for the Tracked out levels, which the game prepares while you are in the menu
 - An Xbox-style controller, or keyboard and mouse
 
 On Linux:
@@ -225,7 +245,7 @@ On Linux:
 - A separate graphics card with Vulkan support and an up-to-date driver (Mesa, or NVIDIA's own)
 - Memory, disk space and controller as above
 
-It's made on an RTX 4080 Super. Version 1.1 also ran on an RTX 3080 and an RX 9070 XT, but Medium was slow on those. The minimum card isn't known yet. Graphics built into the processor were too slow. If the game runs slowly, try Low graphics and fewer skiers. Full screen on the Display page can give a few FPS more than Borderless. The Linux version has been tried on one PC so far.
+It's made on an RTX 4080 Super. Version 1.1 also ran on an RTX 3080 and an RX 9070 XT, but Medium was slow on those. The minimum card isn't known yet. Graphics built into the processor were too slow. If the game runs slowly, try Low graphics and fewer skiers. Full screen under **Settings**, **Graphics**, **Window** can give a few FPS more than Borderless. The Linux version has been tried on one PC so far.
 
 ## Install
 
@@ -233,7 +253,7 @@ It's made on an RTX 4080 Super. Version 1.1 also ran on an RTX 3080 and an RX 90
 
 1. Download the zip from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
 2. Right-click it and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `Ski 1.5.4` folder and run `Ski.exe`. Keep all the files together.
+3. Open the `Ski 1.6` folder and run `Ski.exe`. Keep all the files together.
 
 If it doesn't start, crashes, shows a broken picture or runs much slower than an older version, install the newest graphics driver. If that doesn't help, add `--rendering-driver vulkan` to the target of a shortcut to `Ski.exe`. The steps are in the Read me that comes with the game.
 
@@ -241,19 +261,19 @@ If Windows says "Windows protected your PC", that's because the game isn't signe
 
 ### Linux
 
-1. Download `Ski.1.5.4.Linux.tar.gz` from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
-2. Extract it: `tar -xzf Ski.1.5.4.Linux.tar.gz`
-3. Open the `Ski 1.5.4` folder and run `Ski.x86_64`. Keep all the files together.
+1. Download `Ski.1.6.Linux.tar.gz` from the [latest release](https://github.com/noah-johnson/ski-game/releases/latest).
+2. Extract it: `tar -xzf Ski.1.6.Linux.tar.gz`
+3. Open the `Ski 1.6` folder and run `Ski.x86_64`. Keep all the files together.
 
 It needs no Steam and no Proton. If it doesn't start, run it from a terminal to see why. Your settings are kept in `~/.local/share/Ski`.
 
 ### Updating
 
-From 1.5.2 on, the menu shows a line when a new version is out. One press downloads it, checks it and opens the game again, and if the new version doesn't start, the old one comes back. It needs about 750 MB of free disk space for a moment. For this the game asks GitHub once after each start which version is the newest, and it sends nothing about you or your computer.
+From 1.5.2 on, the menu shows a line when a new version is out. One press downloads it, checks it and opens the game again, and if the new version doesn't start, the old one comes back. It needs about 1 GB of free disk space for a moment. For this the game asks GitHub once after each start which version is the newest, and it sends nothing about you or your computer.
 
 To update by hand, or from 1.5.1 and older, delete the old game folder and extract the new one. Your settings are kept in `%APPDATA%\Ski`, so they stay. Reports you saved are in the game folder, so keep the ones you still want first. To remove the game, delete both folders.
 
-Found a bug? [Open an issue](https://github.com/noah-johnson/ski-game/issues) and include your graphics card, processor and the game version. If something looked wrong while you were skiing, press D-pad right or F8 right after it. The game saves the last 10 seconds as a zip, which you find under **Settings**, **Graphics**, **Show the reports**. It holds a short film, a picture and numbers about your skiing and settings, and no names. The game never sends it by itself.
+Found a bug? [Open an issue](https://github.com/noah-johnson/ski-game/issues) and include your graphics card, processor and the game version. If something looked wrong while you were skiing, press D-pad right or F8 right after it. The game saves the last 10 seconds as a zip, which you find under **Settings**, **Debug**, **Show the reports**. It holds a short film, a picture and numbers about your skiing and settings, and no names. The game never sends it by itself.
 
 ## Credits
 
